@@ -6,7 +6,7 @@ Each course has its own folder with material to study and prepare for the exam. 
 
 ## Courses
 
-| Course | Complete notes |
+| Course | Stevia Links |
 |---|---|
 | [Stochastic Methods](stochastic-methods) | [Full notes on Stuvia](https://www.stuvia.com/doc/13787701/stochastic-methods-complete-notes-probability-markov-chains-and-martingales) |
 
